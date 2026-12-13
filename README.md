@@ -41,7 +41,9 @@ Run backend tests with `python -m pip install -r backend/requirements-dev.txt` a
 ## Project media
 
 - [Recorded demo](httpsca-project-mgmt.vercel.applogin.mp4)
-- [Interface capture](httpsca-project-mgmt.vercel.applogin.png)
+- [Authentication and project workflow diagram](httpsca-project-mgmt.vercel.applogin.png)
+
+![ProjectHub dashboard with two seeded demo projects and task progress](docs/screenshots/projecthub-dashboard.webp)
 
 ## Project structure
 
