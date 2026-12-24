@@ -7,6 +7,12 @@
 
 <p align="center">Python · FastAPI · Clerk · Neon Postgres · HTML/CSS/JavaScript</p>
 
+## Live preview
+
+![Live screenshot of CodeAlpha Project Management](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://ca-project-mgmt.vercel.app/login)
+
 ## Project overview
 
 Clerk authenticates users, while Neon stores projects, memberships, tasks, and comments. The interface supports private projects, shared team access, task status, priority, assignees, and comments. The repository includes a browser UI, screenshots, and a recorded demo.
