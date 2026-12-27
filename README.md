@@ -1,5 +1,13 @@
 # CodeAlpha Project Management
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://ca-project-mgmt.vercel.app/login)
+
+🌐 **Live App:** [https://ca-project-mgmt.vercel.app/login](https://ca-project-mgmt.vercel.app/login)
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FCodeAlpha_ProjectManagement-181717?style=flat-square&logo=github)](https://github.com/kalyan870/CodeAlpha_ProjectManagement) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/CodeAlpha_ProjectManagement) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://ca-project-mgmt.vercel.app/login)
 
 <p align="center"><strong>A project and task-management prototype with a FastAPI backend, team membership, tasks, and comments.</strong></p>
